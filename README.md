@@ -6,7 +6,7 @@
 
 <!-- Animated Typing Text (linking directly to live portfolio) -->
 <a href="https://simranx.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;AI+%26+Full+Stack+Developer;GenAI+%7C+LLMs+%7C+Agentic+AI;Building+impactful+technology;Smart+India+Hackathon+(SIH+'25)+Finalist;explore+portfolio+@+simranx.vercel.app" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;AI+%26+Full+Stack+Developer;GenAI+%7C+LLMs+%7C+Agentic+AI;Building+impactful+technology" alt="Typing SVG" />
 </a>
 
 <br/><br/>
