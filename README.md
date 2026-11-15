@@ -31,12 +31,16 @@
 
 ## 👩‍💻 Executive Summary
 
-- 🎓 **B.Tech in Computer Science** at **Oriental Institute of Science & Technology (OIST), Bhopal** with a **9.17 CGPA** academic track record.
+<img align="right" src="https://raw.githubusercontent.com/Simrangupta2105/simrangupta2105/main/assets/girl-coding.gif" width="310" alt="Girl Coding Animation" />
+
+- 🎓 **B.Tech in Computer Science** at **Oriental Institute of Science & Technology (OIST), Bhopal** ('28).
 - 🧠 **Multi-Agent AI Architect**: Built **[VeriAI](https://github.com/Simrangupta2105/VeriAI)**, an end-to-end claim-level AI Hallucination Detection & Verification System featuring a 6-agent pipeline, atomic proposition typing, adversarial critic loops, and deterministic reliability scoring.
 - 📦 **Enterprise Systems Engineer**: Built **SurplusSync**, a full-stack surplus food redistribution platform engineered with **Django REST Framework**, **React 19**, **TypeScript**, and **django-q2** executing automated First-Expired-First-Out (FEFO) logistics and spoilage alerts.
 - 🏅 **Smart India Hackathon (SIH 2025) National Finalist**: Architected and demonstrated the **SignSense Glove**, an embedded wearable device translating real-time Indian Sign Language (ISL) gestures into digital communication.
 - 💼 **Industry-Trained Engineer**: Completed practical technical internships with **IBM SkillsBuild** (Applied AIML pipelines & model evaluation) and **Infosys Springboard** (Core Java, OOP architecture & clean code paradigms).
 - 🥈 **National Innovation Honor**: Awarded **2nd Runner-Up at IIT Kanpur Policy Hackathon** for formulating an actionable, data-informed policy framework.
+
+<br clear="right"/>
 
 ---
 
@@ -267,7 +271,7 @@
 | :--- | :--- | :---: | :--- |
 | 🏅 **Smart India Hackathon Finalist** | SIH 2025 (Govt. of India / AICTE) | Dec 2025 | Selected among elite national engineering teams for the hardware-based **SignSense Glove** ISL prototype. |
 | 🥈 **2nd Runner-Up** | Policy Hackathon @ **IIT Kanpur** | Jan 2026 | Recognized for creating a structured, data-backed policy blueprint addressing socio-economic problems. |
-| 🎓 **Academic Excellence (9.17 CGPA)** | Oriental Institute of Science & Technology | 2024 – Present | Maintained consistent top-percentile academic standing across core computer science coursework. |
+| 🎓 **Computer Science Scholar** | Oriental Institute of Science & Technology | 2024 – Present | Pursuing B.Tech CSE with specialization in Distributed Systems, Core Java & Applied AI. |
 
 ---
 
