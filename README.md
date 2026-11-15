@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Simran Gupta — AI Agents & Backend Engineer" />
-
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Simran%20Gupta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20agents%20%7C%20backend%20%7C%20builder&descSize=18&descAlignY=58" width="100%" alt="Simran Gupta" />
 
 <!-- Animated Typing Text (linking directly to live portfolio) -->
 <a href="https://simranx.vercel.app/" target="_blank">
@@ -197,6 +195,6 @@ const simran = {
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%" alt="Animated divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
 
 </div>
