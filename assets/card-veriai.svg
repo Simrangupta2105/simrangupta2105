@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 115" width="100%" height="115" fill="none">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <!-- Subtle Looping Border Glow -->
+    <linearGradient id="borderGlow1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30363D" />
+      <stop offset="35%" stop-color="#A78BFA" stop-opacity="0.8">
+        <animate attributeName="stop-opacity" values="0.3;0.9;0.3" dur="4.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.6">
+        <animate attributeName="stop-opacity" values="0.2;0.7;0.2" dur="4.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#30363D" />
+    </linearGradient>
+
+    <!-- Subtle Left Accent Pulse -->
+    <radialGradient id="pulseAura1" cx="0%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.25">
+        <animate attributeName="stop-opacity" values="0.12;0.30;0.12" dur="3.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      
+      @keyframes arrowShift {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(3px, -3px); }
+      }
+      .link-arrow {
+        animation: arrowShift 2.5s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect width="840" height="115" rx="12" fill="url(#cardBg1)" stroke="url(#borderGlow1)" stroke-width="1.2" />
+  <rect width="300" height="115" rx="12" fill="url(#pulseAura1)" />
+
+  <!-- Left Accent Strip -->
+  <rect x="0" y="24" width="4" height="67" rx="2" fill="#A78BFA">
+    <animate attributeName="fill-opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Icon + Project Title -->
+  <g transform="translate(32, 24)">
+    <circle cx="14" cy="14" r="14" fill="#A78BFA" fill-opacity="0.15" />
+    <text x="14" y="19" font-size="15" text-anchor="middle">🧠</text>
+    
+    <text x="38" y="20" fill="#FFFFFF" font-size="18" font-weight="700" class="sans" letter-spacing="-0.3">
+      VeriAI
+    </text>
+
+    <!-- Category Pill -->
+    <g transform="translate(112, 4)">
+      <rect width="145" height="20" rx="10" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="0.8" />
+      <text x="72" y="14" fill="#DDD6FE" font-size="10.5" font-weight="600" class="mono" text-anchor="middle">MULTI-AGENT SYSTEM</text>
+    </g>
+  </g>
+
+  <!-- One-Line Description -->
+  <text x="32" y="68" fill="#9CA3AF" font-size="13" font-weight="400" class="sans">
+    Multi-agent AI hallucination detection &amp; zero-trust factual verification with atomic claim decomposition.
+  </text>
+
+  <!-- Tech Badges -->
+  <g transform="translate(32, 82)">
+    <!-- Badge 1: FastAPI -->
+    <rect x="0" y="0" width="62" height="18" rx="4" fill="#009688" fill-opacity="0.16" stroke="#009688" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="31" y="13" fill="#5EEAD4" font-size="10" font-weight="500" class="mono" text-anchor="middle">FastAPI</text>
+
+    <!-- Badge 2: Python 3.11 -->
+    <rect x="70" y="0" width="80" height="18" rx="4" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="110" y="13" fill="#93C5FD" font-size="10" font-weight="500" class="mono" text-anchor="middle">Python 3.11</text>
+
+    <!-- Badge 3: React 18 -->
+    <rect x="158" y="0" width="66" height="18" rx="4" fill="#06B6D4" fill-opacity="0.16" stroke="#06B6D4" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="191" y="13" fill="#67E8F9" font-size="10" font-weight="500" class="mono" text-anchor="middle">React 18</text>
+
+    <!-- Badge 4: Pydantic v2 -->
+    <rect x="232" y="0" width="80" height="18" rx="4" fill="#EC4899" fill-opacity="0.16" stroke="#EC4899" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="272" y="13" fill="#F472B6" font-size="10" font-weight="500" class="mono" text-anchor="middle">Pydantic v2</text>
+  </g>
+
+  <!-- Action Arrow -->
+  <g transform="translate(796, 32)" class="link-arrow">
+    <circle cx="10" cy="10" r="14" fill="#21262D" stroke="#30363D" stroke-width="0.8" />
+    <path d="M 6 14 L 14 6 M 9 6 L 14 6 L 14 11" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

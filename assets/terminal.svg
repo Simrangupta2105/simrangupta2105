@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="100%" height="200" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <!-- Clip Paths for Typing Animation -->
+    <!-- Total Loop Duration: 12 seconds -->
+    <!-- Line 1 Command: "whoami" (types 0.6s -> 1.8s) -->
+    <clipPath id="clipCmd1">
+      <rect x="180" y="50" height="25" width="0">
+        <animate attributeName="width" 
+          values="0; 0; 75; 75; 0" 
+          keyTimes="0; 0.05; 0.16; 0.92; 1" 
+          dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <!-- Line 1 Output: reveals at 2.1s -->
+    <clipPath id="clipOut1">
+      <rect x="44" y="76" height="24" width="0">
+        <animate attributeName="width" 
+          values="0; 0; 450; 450; 0" 
+          keyTimes="0; 0.18; 0.22; 0.92; 1" 
+          dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <!-- Line 2 Command: "cat focus.json" (types 3.0s -> 4.8s) -->
+    <clipPath id="clipCmd2">
+      <rect x="180" y="105" height="25" width="0">
+        <animate attributeName="width" 
+          values="0; 0; 130; 130; 0" 
+          keyTimes="0; 0.26; 0.40; 0.92; 1" 
+          dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <!-- Line 2 Output: reveals at 5.1s -->
+    <clipPath id="clipOut2">
+      <rect x="44" y="132" height="24" width="0">
+        <animate attributeName="width" 
+          values="0; 0; 740; 740; 0" 
+          keyTimes="0; 0.43; 0.47; 0.92; 1" 
+          dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <!-- Line 3 Prompt: appears at 6.0s -->
+    <clipPath id="clipPrompt3">
+      <rect x="44" y="160" height="25" width="0">
+        <animate attributeName="width" 
+          values="0; 0; 160; 160; 0" 
+          keyTimes="0; 0.50; 0.53; 0.92; 1" 
+          dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect width="840" height="200" rx="12" fill="url(#termGrad)" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Window Header Bar -->
+  <path d="M 0 12 C 0 5.37 5.37 0 12 0 L 828 0 C 834.63 0 840 5.37 840 12 L 840 36 L 0 36 Z" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  
+  <!-- Window Controls (Red / Amber / Green) -->
+  <circle cx="24" cy="18" r="5.5" fill="#EF4444" />
+  <circle cx="42" cy="18" r="5.5" fill="#F59E0B" />
+  <circle cx="60" cy="18" r="5.5" fill="#10B981" />
+
+  <!-- Window Title -->
+  <text x="420" y="22" fill="#8B949E" font-size="12" font-weight="500" class="mono" text-anchor="middle">
+    simran@bhopal:~ (zsh)
+  </text>
+
+  <!-- ==================== LINE 1 ==================== -->
+  <!-- Prompt 1 (always visible) -->
+  <text x="44" y="68" fill="#A78BFA" font-size="13.5" font-weight="700" class="mono">simran@dev</text>
+  <text x="132" y="68" fill="#8B949E" font-size="13.5" font-weight="500" class="mono">:</text>
+  <text x="142" y="68" fill="#F59E0B" font-size="13.5" font-weight="600" class="mono">~$</text>
+
+  <!-- Typed Command 1: "whoami" -->
+  <g clip-path="url(#clipCmd1)">
+    <text x="180" y="68" fill="#F3F4F6" font-size="13.5" font-weight="500" class="mono">whoami</text>
+  </g>
+
+  <!-- Output 1 -->
+  <g clip-path="url(#clipOut1)">
+    <text x="44" y="94" fill="#34D399" font-size="13" font-weight="500" class="mono">
+      ↳ Simran Gupta — software engineer &amp; AI agents builder
+    </text>
+  </g>
+
+  <!-- ==================== LINE 2 ==================== -->
+  <!-- Prompt 2 (appears around 3s) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0; 0; 1; 1; 0" keyTimes="0; 0.23; 0.25; 0.92; 1" dur="12s" repeatCount="indefinite" />
+    <text x="44" y="122" fill="#A78BFA" font-size="13.5" font-weight="700" class="mono">simran@dev</text>
+    <text x="132" y="122" fill="#8B949E" font-size="13.5" font-weight="500" class="mono">:</text>
+    <text x="142" y="122" fill="#F59E0B" font-size="13.5" font-weight="600" class="mono">~$</text>
+  </g>
+
+  <!-- Typed Command 2: "cat focus.json" -->
+  <g clip-path="url(#clipCmd2)">
+    <text x="180" y="122" fill="#F3F4F6" font-size="13.5" font-weight="500" class="mono">cat focus.json</text>
+  </g>
+
+  <!-- Output 2 -->
+  <g clip-path="url(#clipOut2)">
+    <text x="44" y="148" fill="#E5E7EB" font-size="12.5" font-weight="500" class="mono">
+      { <tspan fill="#A78BFA">"focus"</tspan>: [<tspan fill="#FDE68A">"AI Agents"</tspan>, <tspan fill="#FDE68A">"LLMs"</tspan>, <tspan fill="#FDE68A">"Django"</tspan>, <tspan fill="#FDE68A">"PostgreSQL"</tspan>], <tspan fill="#A78BFA">"status"</tspan>: <tspan fill="#34D399">"shipping"</tspan> }
+    </text>
+  </g>
+
+  <!-- ==================== LINE 3 ==================== -->
+  <!-- Prompt 3 (appears around 6s) -->
+  <g clip-path="url(#clipPrompt3)">
+    <text x="44" y="176" fill="#A78BFA" font-size="13.5" font-weight="700" class="mono">simran@dev</text>
+    <text x="132" y="176" fill="#8B949E" font-size="13.5" font-weight="500" class="mono">:</text>
+    <text x="142" y="176" fill="#F59E0B" font-size="13.5" font-weight="600" class="mono">~$</text>
+  </g>
+
+  <!-- Active Blinking Cursor on Line 3 -->
+  <rect x="180" y="163" width="8" height="15" fill="#A78BFA">
+    <animate attributeName="opacity" values="0; 0; 1; 0; 1; 0" keyTimes="0; 0.50; 0.55; 0.65; 0.75; 1" dur="1.2s" repeatCount="indefinite" />
+  </rect>
+</svg>

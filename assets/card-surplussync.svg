@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 115" width="100%" height="115" fill="none">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <!-- Looping Border Glow -->
+    <linearGradient id="borderGlow2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30363D" />
+      <stop offset="40%" stop-color="#F59E0B" stop-opacity="0.8">
+        <animate attributeName="stop-opacity" values="0.25;0.85;0.25" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="75%" stop-color="#A78BFA" stop-opacity="0.6">
+        <animate attributeName="stop-opacity" values="0.2;0.7;0.2" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#30363D" />
+    </linearGradient>
+
+    <!-- Subtle Left Accent Pulse -->
+    <radialGradient id="pulseAura2" cx="0%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.10;0.26;0.10" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      
+      @keyframes arrowShift {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(3px, -3px); }
+      }
+      .link-arrow {
+        animation: arrowShift 2.5s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect width="840" height="115" rx="12" fill="url(#cardBg2)" stroke="url(#borderGlow2)" stroke-width="1.2" />
+  <rect width="300" height="115" rx="12" fill="url(#pulseAura2)" />
+
+  <!-- Left Accent Strip -->
+  <rect x="0" y="24" width="4" height="67" rx="2" fill="#F59E0B">
+    <animate attributeName="fill-opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Icon + Project Title -->
+  <g transform="translate(32, 24)">
+    <circle cx="14" cy="14" r="14" fill="#F59E0B" fill-opacity="0.15" />
+    <text x="14" y="19" font-size="15" text-anchor="middle">📦</text>
+    
+    <text x="38" y="20" fill="#FFFFFF" font-size="18" font-weight="700" class="sans" letter-spacing="-0.3">
+      SurplusSync
+    </text>
+
+    <!-- Category Pill -->
+    <g transform="translate(160, 4)">
+      <rect width="165" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="0.8" />
+      <text x="82" y="14" fill="#FDE68A" font-size="10.5" font-weight="600" class="mono" text-anchor="middle">ENTERPRISE LOGISTICS</text>
+    </g>
+  </g>
+
+  <!-- One-Line Description -->
+  <text x="32" y="68" fill="#9CA3AF" font-size="13" font-weight="400" class="sans">
+    Surplus food redistribution platform with FEFO batch tracking, automated spoilage alerts &amp; background tasks.
+  </text>
+
+  <!-- Tech Badges -->
+  <g transform="translate(32, 82)">
+    <!-- Badge 1: Django REST -->
+    <rect x="0" y="0" width="88" height="18" rx="4" fill="#092E20" fill-opacity="0.4" stroke="#10B981" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="44" y="13" fill="#6EE7B7" font-size="10" font-weight="500" class="mono" text-anchor="middle">Django REST</text>
+
+    <!-- Badge 2: React 19 -->
+    <rect x="96" y="0" width="66" height="18" rx="4" fill="#06B6D4" fill-opacity="0.16" stroke="#06B6D4" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="129" y="13" fill="#67E8F9" font-size="10" font-weight="500" class="mono" text-anchor="middle">React 19</text>
+
+    <!-- Badge 3: TypeScript -->
+    <rect x="170" y="0" width="78" height="18" rx="4" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="209" y="13" fill="#93C5FD" font-size="10" font-weight="500" class="mono" text-anchor="middle">TypeScript</text>
+
+    <!-- Badge 4: PostgreSQL -->
+    <rect x="256" y="0" width="82" height="18" rx="4" fill="#6366F1" fill-opacity="0.16" stroke="#6366F1" stroke-opacity="0.4" stroke-width="0.8" />
+    <text x="297" y="13" fill="#A5B4FC" font-size="10" font-weight="500" class="mono" text-anchor="middle">PostgreSQL</text>
+  </g>
+
+  <!-- Action Arrow -->
+  <g transform="translate(796, 32)" class="link-arrow">
+    <circle cx="10" cy="10" r="14" fill="#21262D" stroke="#30363D" stroke-width="0.8" />
+    <path d="M 6 14 L 14 6 M 9 6 L 14 6 L 14 11" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
