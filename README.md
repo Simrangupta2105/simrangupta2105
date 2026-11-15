@@ -4,7 +4,7 @@
 
 <!-- Animated Typing Text (linking directly to live portfolio) -->
 <a href="https://simranx.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3800&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist;langchain+%2B+langgraph+%2B+crewai+%2B+rag;django+%2B+fastapi+%2B+react+%2B+postgresql;explore+portfolio+@+simranx.vercel.app;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;AI+%26+Full+Stack+Developer;GenAI+%7C+LLMs+%7C+Agentic+AI;Building+impactful+technology;Smart+India+Hackathon+(SIH+'25)+Finalist;explore+portfolio+@+simranx.vercel.app" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -31,15 +31,16 @@ const simran = {
   portfolio: "https://simranx.vercel.app",
   based_in:  "Bhopal, India 🇮🇳",
   edu:       "B.Tech CS @ OIST Bhopal — '28",
-  roles:     ["software engineer",
+  roles:     ["Computer Science Engineer",
+              "AI & Full Stack Developer",
               "AI agents builder"],
-  interests: ["Agentic AI & LLMs",
-              "LangChain / LangGraph",
+  focus:     ["GenAI", "LLMs", "Agentic AI"],
+  interests: ["LangChain / LangGraph",
               "RAG & CrewAI",
               "backend & product"],
   awards:    ["SIH '25 National Finalist",
               "IIT Kanpur Hackathon 2nd Runner-Up"],
-  mode:      "always building something",
+  mode:      "Building impactful technology",
 };
 ```
 
