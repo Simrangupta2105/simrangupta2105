@@ -91,13 +91,6 @@ const simran = {
 
 <br/>
 
-## 💼 intern
-
-**Infosys Springboard** · Java Technology Intern · *Nov 2025 – Dec 2025*  
-Core Java, OOP and SOLID principles, Collections Framework.
-
-<br/>
-
 ## ⚡ always
 
 ```diff
