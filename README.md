@@ -4,11 +4,11 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%26+Systems+Architect;Multi-Agent+AI+Systems+%7C+VeriAI;Enterprise+Full-Stack+%7C+SurplusSync;Smart+India+Hackathon+(SIH+'25)+Finalist+🏅;Core+Java+%7C+Python+%7C+Applied+AI%2FML;Embedded+IoT+%26+Wearable+Tech+Innovator;IIT+Kanpur+Policy+Hackathon+2nd+Runner-Up+🥈" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%26+Backend+Architect;LLMs+%7C+AI+Agents+%7C+GenAI+Backend;Django+%2B+PostgreSQL+%2B+FastAPI;Multi-Agent+Verification+%7C+VeriAI;Enterprise+Logistics+%7C+SurplusSync;Smart+India+Hackathon+(SIH+'25)+Finalist+🏅;IIT+Kanpur+Policy+Hackathon+2nd+Runner-Up+🥈" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  🚀 <b>Software Engineer</b> &nbsp;|&nbsp; 🧠 <b>Multi-Agent AI & Systems</b> &nbsp;|&nbsp; ⚡ <b>Hardware & IoT Innovator</b>
+  🚀 <b>Software Engineer</b> &nbsp;|&nbsp; 🤖 <b>AI Agents & LLMs</b> &nbsp;|&nbsp; ⚙️ <b>GenAI & Django Backend</b> &nbsp;|&nbsp; 🗄️ <b>PostgreSQL</b>
 </p>
 
 <p align="center">
@@ -169,43 +169,63 @@
 
 <div align="center">
 
-### ⚡ Programming Languages
-[![Languages](https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=dark)](https://skillicons.dev)
+### 🤖 Generative AI, LLMs & AI Agents
+[![AI & ML](https://skillicons.dev/icons?i=py,sklearn&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-### 🧠 AI, Machine Learning & Multi-Agent Systems
-[![Data Science](https://skillicons.dev/icons?i=sklearn,pandas,numpy,py&theme=dark)](https://skillicons.dev)
-
-<br/>
-
-<img src="https://img.shields.io/badge/Multi--Agent_Systems-Agentic_AI-00F7FF?style=for-the-badge&logo=openai&logoColor=black" />
+<img src="https://img.shields.io/badge/LLMs-Large_Language_Models-00F7FF?style=for-the-badge&logo=openai&logoColor=black" />
 &nbsp;
-<img src="https://img.shields.io/badge/Hallucination_Detection-NLI_Grounding-4CAF50?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Agents-Multi--Agent_Workflows-00C49F?style=for-the-badge&logo=fastapi&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/GenAI_Backend-Production_Pipelines-7B1FA2?style=for-the-badge&logo=python&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Hallucination_Detection-NLI_Grounding-4CAF50?style=for-the-badge&logo=shield&logoColor=white" />
 &nbsp;
 <img src="https://img.shields.io/badge/Scikit--Learn-Model_Training-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Feature_Engineering-Pipelines-FF6F00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+<img src="https://img.shields.io/badge/Feature_Engineering-Data_Pipelines-FF6F00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 
 <br/><br/>
 
-### 🗄️ Backend, Databases & Distributed Systems
-[![Backend](https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,java&theme=dark)](https://skillicons.dev)
+### ⚙️ Backend Engineering
+[![Backend](https://skillicons.dev/icons?i=django,fastapi,java,python&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-<img src="https://img.shields.io/badge/Django_REST_Framework-API_Design-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-Backend_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/Django_REST_Framework-API_Design-A30000?style=for-the-badge&logo=django&logoColor=white" />
 &nbsp;
 <img src="https://img.shields.io/badge/FastAPI-Async_Microservices-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/django--q2-Async_Task_Queue-4169E1?style=for-the-badge&logo=python&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/django--q2-Async_Task_Processing-4169E1?style=for-the-badge&logo=python&logoColor=white" />
 &nbsp;
 <img src="https://img.shields.io/badge/Core_Java-Enterprise_OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/RESTful_APIs-JWT_Auth-2B5B84?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+
+<br/><br/>
+
+### 🗄️ Database & Storage
+[![Database](https://skillicons.dev/icons?i=postgres,mysql&theme=dark)](https://skillicons.dev)
+
+<br/>
+
+<img src="https://img.shields.io/badge/PostgreSQL-Primary_Relational_DB-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/PostgreSQL-ORM_Task_Broker-2E5B82?style=for-the-badge&logo=postgresql&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/MySQL-Relational_Design-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Database_Indexing-Query_Optimization-FF8F00?style=for-the-badge&logo=databricks&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/Schema_Architecture-ACID_Transactions-455A64?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 <br/><br/>
 
 ### 🎨 Frontend & Design Systems
-[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,ts,js&theme=dark)](https://skillicons.dev)
 
 <br/>
 
@@ -219,18 +239,18 @@
 
 <br/><br/>
 
-### 🛠️ Developer Tools & Hardware Prototyping
+### 🛠️ Developer Tools & Prototyping
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark)](https://skillicons.dev)
 
 <br/>
 
+<img src="https://img.shields.io/badge/Git_&_GitHub-Version_Control-181717?style=for-the-badge&logo=github&logoColor=white" />
+&nbsp;
 <img src="https://img.shields.io/badge/VS_Code-Development-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 &nbsp;
 <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Embedded_Sensors-Wearable_Prototyping-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/PostgreSQL-ORM_Broker-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 
 </div>
 
