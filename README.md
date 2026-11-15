@@ -148,9 +148,13 @@ const simran = {
 
 <img src="https://streak-stats.demolab.com?user=simrangupta2105&theme=dark&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=6B7280&stroke=30363D" alt="GitHub streak" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=simrangupta2105&bg_color=0D1117&color=A78BFA&line=A78BFA&point=F59E0B&area=true&area_color=A78BFA&hide_border=true&radius=10" alt="Contribution activity graph" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
