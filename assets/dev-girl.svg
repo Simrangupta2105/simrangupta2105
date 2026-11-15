@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" fill="none">
+  <defs>
+    <!-- Background / Shadow Gradients -->
+    <radialGradient id="deskGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1B36" />
+      <stop offset="100%" stop-color="#1A1024" />
+    </linearGradient>
+
+    <!-- Clip Path for Monitor 1 Code Typing -->
+    <clipPath id="monitorCodeClip">
+      <rect x="135" y="115" width="130" height="75">
+        <animate attributeName="height" values="18; 36; 54; 72; 72; 18" keyTimes="0; 0.2; 0.4; 0.65; 0.9; 1" dur="7s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono-code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      
+      /* Steam Animation */
+      @keyframes steamRise {
+        0% { transform: translateY(0px) scaleX(1); opacity: 0; }
+        40% { opacity: 0.65; }
+        80% { opacity: 0.2; }
+        100% { transform: translateY(-16px) scaleX(1.4); opacity: 0; }
+      }
+      .steam-1 { animation: steamRise 2.8s ease-out infinite; transform-origin: 72px 212px; }
+      .steam-2 { animation: steamRise 3.2s ease-out infinite 1.2s; transform-origin: 78px 212px; }
+
+      /* Floating code tokens */
+      @keyframes floatUp1 {
+        0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.3; }
+        50% { transform: translateY(-8px) rotate(4deg); opacity: 0.8; }
+      }
+      @keyframes floatUp2 {
+        0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.25; }
+        50% { transform: translateY(-10px) rotate(-6deg); opacity: 0.75; }
+      }
+      .token-1 { animation: floatUp1 4s ease-in-out infinite; }
+      .token-2 { animation: floatUp2 4.5s ease-in-out infinite 0.8s; }
+      .token-3 { animation: floatUp1 5s ease-in-out infinite 1.5s; }
+
+      /* Head and Bun Sway */
+      @keyframes bunSway {
+        0%, 100% { transform: rotate(0deg); }
+        50% { transform: rotate(3deg); }
+      }
+      .bun-anim {
+        transform-origin: 216px 146px;
+        animation: bunSway 3.2s ease-in-out infinite;
+      }
+
+      /* Hands Typing */
+      @keyframes handsTyping {
+        0%, 100% { transform: translateY(0px); }
+        25% { transform: translateY(-2px) translateX(0.5px); }
+        50% { transform: translateY(0.5px); }
+        75% { transform: translateY(-1.5px) translateX(-0.5px); }
+      }
+      .typing-hands {
+        animation: handsTyping 0.32s infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Ambient Workspace Glow -->
+  <circle cx="210" cy="180" r="160" fill="url(#deskGlow)" />
+
+  <!-- Floating Tech Tokens in background -->
+  <g class="token-1" opacity="0.6">
+    <text x="50" y="90" fill="#A78BFA" font-size="14" font-weight="700" class="mono-code">&lt; / &gt;</text>
+  </g>
+  <g class="token-2" opacity="0.6">
+    <text x="330" y="65" fill="#F59E0B" font-size="16" font-weight="700" class="mono-code">{ }</text>
+  </g>
+  <g class="token-3" opacity="0.5">
+    <text x="375" y="145" fill="#38BDF8" font-size="12" font-weight="600" class="mono-code">01</text>
+  </g>
+
+  <!-- Desk Surface -->
+  <rect x="25" y="235" width="370" height="12" rx="4" fill="#1F2937" stroke="#374151" stroke-width="1" />
+  <rect x="40" y="247" width="10" height="85" rx="2" fill="#111827" />
+  <rect x="370" y="247" width="10" height="85" rx="2" fill="#111827" />
+
+  <!-- ==================== MONITOR 1 (MAIN / CENTER) ==================== -->
+  <!-- Stand -->
+  <rect x="195" y="200" width="16" height="35" rx="2" fill="#334155" />
+  <rect x="180" y="232" width="46" height="4" rx="2" fill="#475569" />
+  <!-- Bezel -->
+  <rect x="125" y="100" width="156" height="102" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+  <!-- Screen -->
+  <rect x="130" y="105" width="146" height="92" rx="4" fill="#0B0F17" />
+  <!-- Code Editor Tab Bar -->
+  <rect x="130" y="105" width="146" height="12" fill="#161F30" />
+  <circle cx="137" cy="111" r="2" fill="#EF4444" />
+  <circle cx="143" cy="111" r="2" fill="#F59E0B" />
+  <circle cx="149" cy="111" r="2" fill="#10B981" />
+  <rect x="156" y="107" width="34" height="7" rx="1.5" fill="#1E293B" />
+  <!-- Screen Code Lines (Typing Loop) -->
+  <g clip-path="url(#monitorCodeClip)">
+    <text x="137" y="126" fill="#A78BFA" font-size="8.5" font-weight="600" class="mono-code">def verify_claim(p):</text>
+    <text x="143" y="138" fill="#38BDF8" font-size="8" font-weight="500" class="mono-code">  ev = search(p)</text>
+    <text x="143" y="150" fill="#FBBF24" font-size="8" font-weight="500" class="mono-code">  score = eval(ev)</text>
+    <text x="143" y="162" fill="#34D399" font-size="8" font-weight="600" class="mono-code">  return SUPPORTED</text>
+    <text x="137" y="174" fill="#9CA3AF" font-size="7.5" font-weight="500" class="mono-code"># claims verified</text>
+  </g>
+
+  <!-- ==================== MONITOR 2 (RIGHT / AUX) ==================== -->
+  <!-- Stand -->
+  <rect x="318" y="195" width="10" height="40" rx="1.5" fill="#334155" />
+  <rect x="306" y="232" width="34" height="4" rx="2" fill="#475569" />
+  <!-- Bezel -->
+  <rect x="290" y="110" width="76" height="95" rx="5" fill="#1E293B" stroke="#475569" stroke-width="1.2" />
+  <!-- Screen -->
+  <rect x="294" y="114" width="68" height="87" rx="3" fill="#0B0F17" />
+  <!-- Title / Mini Chart -->
+  <rect x="298" y="120" width="36" height="5" rx="1" fill="#334155" />
+  <!-- Animated Metric Bars -->
+  <rect x="298" y="132" width="18" height="28" rx="2" fill="#A78BFA" fill-opacity="0.7">
+    <animate attributeName="height" values="28; 40; 22; 34; 28" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="y" values="132; 120; 138; 126; 132" dur="4s" repeatCount="indefinite" />
+  </rect>
+  <rect x="320" y="126" width="18" height="34" rx="2" fill="#38BDF8" fill-opacity="0.7">
+    <animate attributeName="height" values="34; 20; 42; 26; 34" dur="3.5s" repeatCount="indefinite" />
+    <animate attributeName="y" values="126; 140; 118; 134; 126" dur="3.5s" repeatCount="indefinite" />
+  </rect>
+  <rect x="342" y="138" width="14" height="22" rx="2" fill="#10B981" fill-opacity="0.7">
+    <animate attributeName="height" values="22; 36; 18; 30; 22" dur="4.2s" repeatCount="indefinite" />
+    <animate attributeName="y" values="138; 124; 142; 130; 138" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <!-- Animated Progress Bar at bottom of Monitor 2 -->
+  <rect x="298" y="180" width="60" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="298" y="180" width="10" height="5" rx="2.5" fill="#F59E0B">
+    <animate attributeName="width" values="8; 35; 58; 60; 8" keyTimes="0; 0.4; 0.8; 0.95; 1" dur="5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Keyboard on Desk -->
+  <rect x="160" y="226" width="86" height="7" rx="2" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+
+  <!-- Mousepad and Mouse -->
+  <rect x="254" y="226" width="24" height="7" rx="1.5" fill="#161B22" />
+  <rect x="260" y="227" width="8" height="5" rx="2" fill="#475569" />
+
+  <!-- Coffee Mug and Steam -->
+  <rect x="68" y="215" width="18" height="19" rx="3" fill="#F59E0B" />
+  <!-- Mug Handle -->
+  <path d="M 86 218 C 90 218 90 227 86 227" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Steam Path 1 -->
+  <path d="M 73 211 Q 71 204 74 198 T 73 192" fill="none" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round" class="steam-1" />
+  <!-- Steam Path 2 -->
+  <path d="M 80 211 Q 83 205 79 199 T 81 193" fill="none" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round" class="steam-2" />
+
+  <!-- ==================== THE GIRL (DEVELOPER) ==================== -->
+  <!-- Chair Backrest -->
+  <path d="M 172 188 C 172 165 244 165 244 188 L 244 265 L 172 265 Z" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Hoodie Body -->
+  <path d="M 180 215 C 180 195 194 188 208 188 C 222 188 236 195 236 215 L 242 270 L 174 270 Z" fill="url(#hoodieGrad)" />
+  <!-- Hoodie Collar / Hood Fold -->
+  <path d="M 194 190 Q 208 198 222 190 Q 208 205 194 190 Z" fill="#5B21B6" />
+
+  <!-- Arms reaching to keyboard -->
+  <path d="M 180 218 Q 170 230 186 232" fill="none" stroke="#7C3AED" stroke-width="11" stroke-linecap="round" />
+  <path d="M 236 218 Q 246 230 230 232" fill="none" stroke="#7C3AED" stroke-width="11" stroke-linecap="round" />
+
+  <!-- Hands Typing -->
+  <g class="typing-hands">
+    <circle cx="187" cy="231" r="5" fill="#FCD34D" />
+    <circle cx="229" cy="231" r="5" fill="#FCD34D" />
+  </g>
+
+  <!-- Head and Hair (Back View with Bun) -->
+  <g class="bun-anim">
+    <!-- Neck -->
+    <rect x="203" y="176" width="10" height="14" fill="#FCD34D" rx="2" />
+    <!-- Head Base -->
+    <circle cx="208" cy="164" r="17" fill="url(#hairGrad)" />
+    <!-- Hair Details / Highlights -->
+    <path d="M 194 165 C 195 152 208 148 222 153" fill="none" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.4" />
+    <!-- Top-Knot Hair Bun -->
+    <circle cx="208" cy="144" r="11" fill="url(#hairGrad)" stroke="#581C87" stroke-width="1.2" />
+    <!-- Cute Bun Hairpin / Accent -->
+    <line x1="198" y1="140" x2="220" y2="148" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Thought / Idea Gear Bubble above her head -->
+  <g transform="translate(235, 90)">
+    <!-- Thought Bubble dots -->
+    <circle cx="-12" cy="18" r="2.5" fill="#A78BFA" fill-opacity="0.5" />
+    <circle cx="-6" cy="10" r="3.5" fill="#A78BFA" fill-opacity="0.7" />
+    <!-- Main Bubble -->
+    <circle cx="14" cy="-2" r="17" fill="#161B22" stroke="#A78BFA" stroke-width="1.2" />
+    <!-- Spinning Gear inside -->
+    <g transform="translate(14, -2)">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite" />
+      <circle cx="0" cy="0" r="5" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="3 2" />
+      <circle cx="0" cy="0" r="2" fill="#F59E0B" />
+    </g>
+  </g>
+</svg>

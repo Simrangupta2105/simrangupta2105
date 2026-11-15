@@ -1,17 +1,16 @@
 <div align="center">
 
-<!-- Custom Animated Header SVG -->
-<img src="assets/header.svg" width="100%" alt="Simran Gupta" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Simran%20Gupta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20agents%20%7C%20backend%20%7C%20builder&descSize=18&descAlignY=58" width="100%" alt="Simran Gupta" />
+
+<a href="https://github.com/simrangupta2105">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=i+build+multi-agent+AI+systems;i+break+hallucinations+for+fun;django+%2B+fastapi+%2B+react;always+shipping+something" alt="Typing SVG" />
+</a>
 
 <br/><br/>
 
-<!-- Custom Animated Terminal SVG -->
-<img src="assets/terminal.svg" width="100%" alt="Terminal whoami" />
-
-<br/>
-
-<!-- Custom Animated Sweeping Divider SVG -->
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/simrangupta2105"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
@@ -19,87 +18,129 @@
 
 ## 👾 who am i
 
+<table>
+<tr>
+<td valign="middle">
+
 ```js
 const simran = {
-  name:      "Simran Gupta",
-  based_in:  "Bhopal, India 🇮🇳",
-  edu:       "B.Tech CS @ OIST Bhopal — '28",
-  focus:     ["AI Agents & LLMs", "Django & FastAPI", "PostgreSQL", "React"],
-  mode:      "always building & shipping",
+  name:     "Simran Gupta",
+  based_in: "Bhopal, India 🇮🇳",
+  edu:      "B.Tech CS @ OIST Bhopal — '28",
+  roles:    ["software engineer",
+             "AI agents builder"],
+  interests:["LLMs", "backend", "product"],
+  mode:     "always building something",
 };
 ```
+
+</td>
+<td align="center" valign="middle">
+<img src="assets/dev-girl.svg" width="420" alt="Girl coding at her desk" />
+</td>
+</tr>
+</table>
 
 <br/>
 
 ## 🛠️ building
 
-<a href="https://github.com/simrangupta2105/VeriAI">
-  <img src="assets/card-veriai.svg" width="100%" alt="VeriAI Card" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/simrangupta2105/SurplusSync">
-  <img src="assets/card-surplussync.svg" width="100%" alt="SurplusSync Card" />
-</a>
-
-<br/><br/>
-
-<img src="assets/card-signsense.svg" width="100%" alt="SignSense Glove Card" />
-
-<br/>
-
-🏆 **2nd Runner-Up** · IIT Kanpur Policy Hackathon *(structured data-backed policy blueprint)*.
-
-<br/>
-
-## ⚡ always
-
-```diff
-+ building multi-agent AI systems that verify their own claims
-+ shipping robust backends with Django, FastAPI, and PostgreSQL
-+ open to: collabs, hackathons, and high-impact engineering
-- not open to: unverified hallucinated claims or slow feedback loops
-```
-
-<br/>
-
-## 🧰 stack
-
-<table width="100%">
+<table>
   <tr>
     <td width="50%" valign="top">
-      <b>🤖 AI &amp; Machine Learning</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="AI & ML" />
+      <h3>🧠 <a href="https://github.com/simrangupta2105/VeriAI">VeriAI</a></h3>
+      Multi-agent AI hallucination detection and verification.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <b>⚙️ Backend &amp; Databases</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,java&theme=dark" alt="Backend & DB" />
+      <h3>📦 SurplusSync</h3>
+      Surplus food redistribution with FEFO logistics and spoilage alerts.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🎨 Frontend</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css&theme=dark" alt="Frontend" />
+      <h3>🧤 SignSense Glove</h3>
+      Wearable that turns Indian Sign Language gestures into digital output. <b>SIH 2025 national finalist.</b>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
+      <img src="https://img.shields.io/badge/Embedded%20C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <b>🛠️ Tools &amp; Hardware</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,cpp&theme=dark" alt="Tools & Hardware" />
+      <h3>🏆 Also</h3>
+      2nd Runner-Up, IIT Kanpur Policy Hackathon.
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 📈 activity
+<div align="center">
+<img src="assets/dev-pipeline.svg" width="100%" alt="Animated dev pipeline: plan, code, test, ship" />
+</div>
+
+<br/>
+
+## 💼 intern
+
+**Infosys Springboard** · Java Technology Intern · *Nov 2025 – Dec 2025*  
+Core Java, OOP and SOLID principles, Collections Framework.
+
+<br/>
+
+## ⚡ always
+
+```diff
++ building something new (check pinned repos)
++ shipping AI agents that fact-check themselves
++ learning whatever the current thing is
++ open to: collabs, hackathons, cold emails
+- not open to: unverified claims 😌
+```
+
+<br/>
+
+## 🧰 tech stack
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake.svg">
-  <img alt="Simran's Contribution Snake" src="https://raw.githubusercontent.com/simrangupta2105/simrangupta2105/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,ts,js" alt="languages" />
+
+<br/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" alt="frontend" />
+
+<br/>
+
+**Backend &amp; Data**<br/>
+<img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,sqlite" alt="backend and data" />
+
+<br/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino" alt="tools" />
+
+</div>
+
+<br/>
+
+## 📈 stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=simrangupta2105&theme=dark&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=6B7280&stroke=30363D" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=simrangupta2105&bg_color=0D1117&color=A78BFA&line=A78BFA&point=F59E0B&area=true&area_color=A78BFA&hide_border=true&radius=10" alt="Contribution activity graph" width="100%" />
 
 </div>
 
@@ -109,14 +150,16 @@ const simran = {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-YOUR--LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;&nbsp;
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-YOUR--EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/simrangupta2105"><img src="https://img.shields.io/badge/GitHub-simrangupta2105-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+🔥 *building something? let's talk.* 🔥
+
+<br/>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-REACH%20OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/simrangupta2105"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
 
 </div>

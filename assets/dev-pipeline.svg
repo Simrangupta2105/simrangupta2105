@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="100%" height="280" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="pipeTermBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E131A" />
+      <stop offset="100%" stop-color="#090D12" />
+    </linearGradient>
+
+    <!-- Traveling Pulse Gradient -->
+    <radialGradient id="pulseGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="1" />
+      <stop offset="40%" stop-color="#A78BFA" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glowFilt" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      
+      /* Terminal typing line animations (10s cycle) */
+      @keyframes lineFade1 { 0%, 5% { opacity: 0; } 8%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes lineFade2 { 0%, 20% { opacity: 0; } 23%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes lineFade3 { 0%, 38% { opacity: 0; } 41%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes lineFade4 { 0%, 56% { opacity: 0; } 59%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes lineFade5 { 0%, 74% { opacity: 0; } 77%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+
+      .term-line-1 { animation: lineFade1 10s infinite; }
+      .term-line-2 { animation: lineFade2 10s infinite; }
+      .term-line-3 { animation: lineFade3 10s infinite; }
+      .term-line-4 { animation: lineFade4 10s infinite; }
+      .term-line-5 { animation: lineFade5 10s infinite; }
+
+      /* Blinking cursor */
+      @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor-blink { animation: blinkCursor 0.8s infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Surface -->
+  <rect width="840" height="280" rx="12" fill="url(#pipeTermBg)" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Window Header Bar -->
+  <path d="M 0 12 C 0 5.37 5.37 0 12 0 L 828 0 C 834.63 0 840 5.37 840 12 L 840 34 L 0 34 Z" fill="#161B22" stroke="#30363D" stroke-width="0.8" />
+  
+  <!-- Mac Window Dots -->
+  <circle cx="22" cy="17" r="5" fill="#EF4444" />
+  <circle cx="38" cy="17" r="5" fill="#F59E0B" />
+  <circle cx="54" cy="17" r="5" fill="#10B981" />
+
+  <!-- Window Title -->
+  <text x="420" y="21" fill="#8B949E" font-size="12" font-weight="500" class="mono" text-anchor="middle">
+    ~/veriai dev.log
+  </text>
+
+  <!-- ==================== TERMINAL OUTPUT LINES ==================== -->
+  <!-- Line 1: Command -->
+  <g class="term-line-1">
+    <text x="36" y="60" fill="#A78BFA" font-size="12" font-weight="600" class="mono">$</text>
+    <text x="52" y="60" fill="#F3F4F6" font-size="12" font-weight="500" class="mono">python -m veriai.pipeline --verify "claims_manifest.json"</text>
+  </g>
+
+  <!-- Line 2: Extract -->
+  <g class="term-line-2">
+    <text x="36" y="80" fill="#10B981" font-size="12" font-weight="600" class="mono">✓</text>
+    <text x="52" y="80" fill="#34D399" font-size="12" font-weight="500" class="mono">[extract]</text>
+    <text x="130" y="80" fill="#9CA3AF" font-size="12" font-weight="400" class="mono">5 atomic propositions isolated across 12 categories</text>
+  </g>
+
+  <!-- Line 3: Retrieve -->
+  <g class="term-line-3">
+    <text x="36" y="100" fill="#10B981" font-size="12" font-weight="600" class="mono">✓</text>
+    <text x="52" y="100" fill="#38BDF8" font-size="12" font-weight="500" class="mono">[retrieve]</text>
+    <text x="130" y="100" fill="#9CA3AF" font-size="12" font-weight="400" class="mono">Wikipedia + DuckDuckGo crawled: 14 authoritative sources</text>
+  </g>
+
+  <!-- Line 4: Verify -->
+  <g class="term-line-4">
+    <text x="36" y="120" fill="#10B981" font-size="12" font-weight="600" class="mono">✓</text>
+    <text x="52" y="120" fill="#FBBF24" font-size="12" font-weight="500" class="mono">[verify]</text>
+    <text x="130" y="120" fill="#9CA3AF" font-size="12" font-weight="400" class="mono">NLI grounded check: 4 SUPPORTED, 1 CONTRADICTION detected</text>
+  </g>
+
+  <!-- Line 5: Critic -->
+  <g class="term-line-5">
+    <text x="36" y="140" fill="#10B981" font-size="12" font-weight="600" class="mono">✓</text>
+    <text x="52" y="140" fill="#A78BFA" font-size="12" font-weight="500" class="mono">[critic]</text>
+    <text x="130" y="140" fill="#9CA3AF" font-size="12" font-weight="400" class="mono">adversarial audit pass complete — reliability score: 94.8%</text>
+  </g>
+
+  <!-- Blinking Cursor -->
+  <rect x="180" y="148" width="8" height="15" fill="#F59E0B" class="cursor-blink" />
+
+  <!-- ==================== PIPELINE VISUALIZATION ==================== -->
+  <!-- Separator between terminal and pipeline -->
+  <line x1="30" y1="172" x2="810" y2="172" stroke="#21262D" stroke-width="1" stroke-dasharray="4 4" />
+
+  <!-- Pipeline Track -->
+  <line x1="120" y1="220" x2="720" y2="220" stroke="#21262D" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Active Flow Fill along track (SMIL loop 6s) -->
+  <line x1="120" y1="220" x2="120" y2="220" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round">
+    <animate attributeName="x2" values="120; 320; 520; 720; 720; 120" keyTimes="0; 0.25; 0.50; 0.75; 0.92; 1" dur="6s" repeatCount="indefinite" />
+  </line>
+
+  <!-- ==================== STAGE 1: PLAN ==================== -->
+  <g transform="translate(120, 220)">
+    <!-- Base Outer Circle -->
+    <circle cx="0" cy="0" r="16" fill="#0E131A" stroke="#30363D" stroke-width="1.8" />
+    <!-- Active Stage Pulse (0s - 1.5s) -->
+    <circle cx="0" cy="0" r="16" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1; 0.3; 0.3; 0.3; 1" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.3; 0.05; 0.05; 0.05; 0.3" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <!-- Core Dot -->
+    <circle cx="0" cy="0" r="5" fill="#A78BFA" />
+    <!-- Label -->
+    <text x="0" y="32" fill="#C4B5FD" font-size="11.5" font-weight="600" class="mono" text-anchor="middle">plan</text>
+  </g>
+
+  <!-- ==================== STAGE 2: CODE ==================== -->
+  <g transform="translate(320, 220)">
+    <circle cx="0" cy="0" r="16" fill="#0E131A" stroke="#30363D" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="16" fill="#38BDF8" fill-opacity="0.05" stroke="#38BDF8" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="0.3; 1; 0.3; 0.3; 0.3" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.05; 0.3; 0.05; 0.05; 0.05" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="5" fill="#38BDF8" />
+    <text x="0" y="32" fill="#7DD3FC" font-size="11.5" font-weight="600" class="mono" text-anchor="middle">code</text>
+  </g>
+
+  <!-- ==================== STAGE 3: TEST ==================== -->
+  <g transform="translate(520, 220)">
+    <circle cx="0" cy="0" r="16" fill="#0E131A" stroke="#30363D" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="16" fill="#F59E0B" fill-opacity="0.05" stroke="#F59E0B" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="0.3; 0.3; 1; 0.3; 0.3" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.05; 0.05; 0.3; 0.05; 0.05" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="5" fill="#F59E0B" />
+    <text x="0" y="32" fill="#FDE68A" font-size="11.5" font-weight="600" class="mono" text-anchor="middle">test</text>
+  </g>
+
+  <!-- ==================== STAGE 4: SHIP ==================== -->
+  <g transform="translate(720, 220)">
+    <circle cx="0" cy="0" r="16" fill="#0E131A" stroke="#30363D" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="16" fill="#10B981" fill-opacity="0.05" stroke="#10B981" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="0.3; 0.3; 0.3; 1; 0.3" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.05; 0.05; 0.05; 0.3; 0.05" keyTimes="0; 0.25; 0.50; 0.75; 1" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="5" fill="#10B981" />
+    <text x="0" y="32" fill="#6EE7B7" font-size="11.5" font-weight="600" class="mono" text-anchor="middle">ship</text>
+  </g>
+
+  <!-- Glowing Traveling Pulse Dot -->
+  <circle cy="220" r="7" fill="url(#pulseGlow)" filter="url(#glowFilt)">
+    <animate attributeName="cx" values="120; 320; 520; 720; 720; 120" keyTimes="0; 0.25; 0.50; 0.75; 0.92; 1" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cy="220" r="3.5" fill="#FFFFFF">
+    <animate attributeName="cx" values="120; 320; 520; 720; 720; 120" keyTimes="0; 0.25; 0.50; 0.75; 0.92; 1" dur="6s" repeatCount="indefinite" />
+  </circle>
+</svg>
