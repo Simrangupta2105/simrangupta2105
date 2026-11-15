@@ -4,11 +4,11 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=680&lines=Software+Engineer+%26+Problem+Solver;Smart+India+Hackathon+(SIH+'25)+Finalist+🏅;Core+Java+%7C+Python+%7C+Applied+AI%2FML;Embedded+IoT+%26+Wearable+Tech+Innovator;IIT+Kanpur+Policy+Hackathon+2nd+Runner-Up+🥈" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%26+Systems+Architect;Multi-Agent+AI+Systems+%7C+VeriAI;Enterprise+Full-Stack+%7C+SurplusSync;Smart+India+Hackathon+(SIH+'25)+Finalist+🏅;Core+Java+%7C+Python+%7C+Applied+AI%2FML;Embedded+IoT+%26+Wearable+Tech+Innovator;IIT+Kanpur+Policy+Hackathon+2nd+Runner-Up+🥈" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  🚀 <b>Software Engineer</b> &nbsp;|&nbsp; 🧠 <b>Applied AI/ML Practitioner</b> &nbsp;|&nbsp; ⚡ <b>Hardware & IoT Innovator</b>
+  🚀 <b>Software Engineer</b> &nbsp;|&nbsp; 🧠 <b>Multi-Agent AI & Systems</b> &nbsp;|&nbsp; ⚡ <b>Hardware & IoT Innovator</b>
 </p>
 
 <p align="center">
@@ -32,10 +32,11 @@
 ## 👩‍💻 Executive Summary
 
 - 🎓 **B.Tech in Computer Science** at **Oriental Institute of Science & Technology (OIST), Bhopal** with a **9.17 CGPA** academic track record.
-- 🏅 **Smart India Hackathon (SIH 2025) National Finalist**: Architected and prototyped the **SignSense Glove**, an embedded wearable device performing real-time Indian Sign Language (ISL) recognition.
+- 🧠 **Multi-Agent AI Architect**: Built **[VeriAI](https://github.com/Simrangupta2105/VeriAI)**, an end-to-end claim-level AI Hallucination Detection & Verification System featuring a 6-agent pipeline, atomic proposition typing, adversarial critic loops, and deterministic reliability scoring.
+- 📦 **Enterprise Systems Engineer**: Built **SurplusSync**, a full-stack surplus food redistribution platform engineered with **Django REST Framework**, **React 19**, **TypeScript**, and **django-q2** executing automated First-Expired-First-Out (FEFO) logistics and spoilage alerts.
+- 🏅 **Smart India Hackathon (SIH 2025) National Finalist**: Architected and demonstrated the **SignSense Glove**, an embedded wearable device translating real-time Indian Sign Language (ISL) gestures into digital communication.
 - 💼 **Industry-Trained Engineer**: Completed practical technical internships with **IBM SkillsBuild** (Applied AIML pipelines & model evaluation) and **Infosys Springboard** (Core Java, OOP architecture & clean code paradigms).
-- 🥈 **National Innovation Honor**: Awarded **2nd Runner-Up at IIT Kanpur Policy Hackathon** for designing an actionable, data-informed policy framework.
-- 🛠️ **Engineering Philosophy**: Building modular, high-reliability software where mathematical precision, clean design patterns, and tangible real-world impact converge.
+- 🥈 **National Innovation Honor**: Awarded **2nd Runner-Up at IIT Kanpur Policy Hackathon** for formulating an actionable, data-informed policy framework.
 
 ---
 
@@ -43,25 +44,31 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│ 1. Foundations & Core Logic                                                                  │
-│    Object-Oriented Programming (OOP) • C++ & Java • Data Structures • Relational SQL         │
+│ 1. Foundations & Algorithmic Logic                                                          │
+│    Object-Oriented Programming (OOP) • Core Java & C++ • Data Structures • Relational SQL    │
 └────────────────────────────────────────┬────────────────────────────────────────────────────┘
                                          ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
 │ 2. Applied Machine Learning & Data Pipelines                                                │
-│    Data Preprocessing • Feature Engineering • Scikit-Learn • Model Training & Evaluation    │
+│    Data Preprocessing • Feature Engineering • Scikit-Learn • Predictive Model Training      │
 │    [IBM SkillsBuild Internship - Edunet Foundation / AICTE]                                 │
 └────────────────────────────────────────┬────────────────────────────────────────────────────┘
                                          ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│ 3. Enterprise Software & Scalable Web Systems                                               │
-│    Modular Java Backends • Clean Code Architecture • Role-Based Web Platforms (ResolveIt)    │
-│    [Infosys Springboard Internship]                                                         │
+│ 3. Enterprise Distributed Systems & Full-Stack Architecture                                 │
+│    Django REST Framework • React 19 / TypeScript • PostgreSQL • Asynchronous django-q2     │
+│    [SurplusSync Logistics Platform • ResolveIt Web Platform • Infosys Springboard]          │
 └────────────────────────────────────────┬────────────────────────────────────────────────────┘
                                          ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│ 4. Hardware-Software Fusion & Assistive AI Prototyping                                      │
-│    Embedded Signal Processing • Microcontroller Interfacing • Wearable Computing            │
+│ 4. Multi-Agent AI Systems & Hallucination Verification                                      │
+│    Claim-Level Atomic Decomposition • NLI Grounding • Adversarial Critic Pass • FastAPI     │
+│    [VeriAI — Production-Grade AI Hallucination Detection & Verification System]             │
+└────────────────────────────────────────┬────────────────────────────────────────────────────┘
+                                         ▼
+┌─────────────────────────────────────────────────────────────────────────────────────────────┐
+│ 5. Hardware-Software Fusion & Assistive Wearables                                           │
+│    Embedded Signal Processing • Microcontroller Interfacing • Wearable Sensor Fusion        │
 │    [SignSense Glove — Smart India Hackathon (SIH 2025) National Finalist]                   │
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -74,30 +81,63 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🧠 [VeriAI](https://github.com/Simrangupta2105/VeriAI)
+> **AI Hallucination Detection & Verification System** • *Multi-Agent Architecture*
+
+- **Problem:** LLMs hallucinate subtle factual errors, invented citations, and numerical contradictions that keyword searches and basic self-consistency checks fail to catch.
+- **Solution:** A zero-trust, claim-level verification engine that breaks generated answers into atomic propositions, retrieves independent multi-source evidence, evaluates provenance credibility, and detects fine-grained contradictions.
+- **Architecture Highlights:**
+  - **6-Agent Async Pipeline:** Answer Generator $\to$ Claim Extraction Agent (12+ proposition types) $\to$ Search Planner $\to$ Multi-Source Evidence Retrieval (Wikipedia API + DuckDuckGo + HTML Scraping) $\to$ Grounded NLI Verifier $\to$ Adversarial Critic Pass $\to$ Deterministic Reliability Engine (0–100 score).
+  - **Explainable Quality Scoring:** Rates domain provenance (Gov/Academic $+92$, Journalism $+80$, UGC/Forums $25$).
+  - **Benchmarked:** Evaluated on a 10-case adversarial benchmark (false facts, outdated data, conflicting attributions, fake citations).
+- **Key Tags:**  
+  `Python 3.11+` `FastAPI` `Pydantic v2` `Multi-Agent System` `NLI Verification` `React 18 / Vite`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 SurplusSync
+> **Enterprise Surplus Food Logistics & Waste Prevention** • *Full-Stack SaaS*
+
+- **Problem:** Millions of tons of edible food expire in commercial hospitality and retail chains due to inefficient manual tracking and delayed redistribution workflows.
+- **Solution:** An enterprise inventory conservation and surplus redistribution platform built for hotels, restaurants, supermarket chains, and food recovery NGOs.
+- **Architecture Highlights:**
+  - **FEFO Batch Tracking:** Implements strict **First-Expired-First-Out (FEFO)** stock deduction and automated spoilage horizon warnings.
+  - **Asynchronous Task Queue:** Employs **django-q2** backed by PostgreSQL ORM broker (`django_q_orm`) for background alerts without Redis or Celery overhead.
+  - **Modern Reactive Frontend:** Built with **React 19**, **Vite**, **TypeScript**, **Tailwind CSS v4**, and **TanStack Query** in a dark-first SaaS interface.
+  - **Dual Operating Modes:** Direct REST API consumption (`VITE_DATA_MODE=live`) with JWT authentication & autonomous in-browser simulation (`demo`).
+- **Key Tags:**  
+  `Django REST Framework` `React 19` `TypeScript` `Tailwind v4` `PostgreSQL` `django-q2`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🧤 SignSense Glove
-> **Smart India Hackathon (SIH 2025) Finalist** • *Hardware-Based Real-Time Assistive Device*
+> **Smart India Hackathon (SIH 2025) Finalist** • *Hardware Assistive Wearable*
 
 - **Problem:** Communication barriers between the speech-and-hearing-impaired community and mainstream society.
-- **Solution:** Developed an ergonomic, sensor-equipped wearable glove that translates **Indian Sign Language (ISL)** gestures into instant digital output.
-- **Architecture:** 
-  - Integrated multi-axis flex and inertial motion sensors for fine-grained gesture tracking.
-  - Implemented embedded microcontroller processing for on-device signal conditioning and low-latency gesture inference.
+- **Solution:** Ergonomic sensor-integrated glove translating **Indian Sign Language (ISL)** gestures into instant digital output.
+- **Architecture Highlights:**
+  - Integrated multi-axis flex sensors and inertial measurement units (IMUs) for real-time spatial orientation tracking.
+  - On-device microcontroller signal processing with custom gesture calibration and noise filtering algorithms.
 - **Key Tags:**  
-  `Embedded C++` `Arduino` `Sensor Fusion` `Signal Processing` `Wearable AI`
+  `Embedded C++` `Arduino` `Sensor Fusion` `Signal Processing` `Wearables` `Assistive Tech`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛡️ ResolveIt
-> **Full-Stack Grievance Redressal Platform** • *Transparency, Accountability & Incident Tracking*
+> **Grievance Redressal Platform** • *Full-Stack Web System*
 
-- **Problem:** Opaque, delayed grievance workflows and untracked customer complaint lifecycles.
-- **Solution:** Built a multi-tenant web platform enabling streamlined incident filing, status auditing, and ticket escalations.
-- **Architecture:** 
-  - Enforced strict **Role-Based Access Control (RBAC)** across users, department staff, and admin supervisors.
-  - Implemented transactional audit trails and automated turnaround metrics to guarantee fast accountability.
+- **Problem:** Opaque grievance handling and untracked incident resolution lifecycles in institutions.
+- **Solution:** Multi-tier complaint management system ensuring rapid response times, accountability, and transparency.
+- **Architecture Highlights:**
+  - Enforced strict **Role-Based Access Control (RBAC)** separating complainants, resolvers, and system administrators.
+  - Real-time incident progression tracking, audit logging, and response turnaround metrics.
 - **Key Tags:**  
-  `JavaScript` `HTML5/CSS3` `MySQL` `RBAC Security` `REST APIs`
+  `JavaScript` `HTML5/CSS3` `MySQL` `RBAC Security` `RESTful APIs`
 
 </td>
 </tr>
@@ -107,11 +147,11 @@
 ### 📈 GDGoist ATS Leaderboard
 > **Employability Intelligence & Skill Benchmarking Platform** • *Data-Driven Scoring & Gamification*
 
-- **Problem:** Developers lack transparent, actionable feedback on how applicant tracking systems (ATS) score their technical resumes.
-- **Solution:** Engineered an interactive employability portal that parses resumes, evaluates skill alignment against market benchmarks, and generates a gamified readiness score.
-- **Architecture:** 
-  - Designed proprietary scoring matrices assessing keyword density, format compatibility, and skill verification.
-  - Incorporated peer networking rankings and step-by-step optimization guidance to maximize hiring outcomes.
+- **Problem:** Developers lack clear, transparent feedback on how ATS screening algorithms evaluate their resumes.
+- **Solution:** An employability portal evaluating resume formatting, skill density, and job readiness through data-driven scoring matrices and peer benchmarking.
+- **Architecture Highlights:**
+  - Proprietary keyword and structural analysis parsing algorithms assessing applicant readiness.
+  - Gamified progression tiers, gap analysis dashboards, and peer network rankings to accelerate career development.
 - **Key Tags:**  
   `Resume Parsing Algorithms` `ATS Scoring` `Gamification Engine` `Data Visualization` `Peer Benchmarking`
 
@@ -126,37 +166,52 @@
 <div align="center">
 
 ### ⚡ Programming Languages
-[![Languages](https://skillicons.dev/icons?i=cpp,java,python,javascript,html,css&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-### 🧠 AI, Machine Learning & Data Science
+### 🧠 AI, Machine Learning & Multi-Agent Systems
 [![Data Science](https://skillicons.dev/icons?i=sklearn,pandas,numpy,py&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Multi--Agent_Systems-Agentic_AI-00F7FF?style=for-the-badge&logo=openai&logoColor=black" />
 &nbsp;
-<img src="https://img.shields.io/badge/Data_Preprocessing-Pipelines-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Hallucination_Detection-NLI_Grounding-4CAF50?style=for-the-badge&logo=fastapi&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Feature_Engineering-Scaling%20%26%20Encoding-FF6F00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-Model_Training-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Scikit--Learn-Model%20Training-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Feature_Engineering-Pipelines-FF6F00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 
 <br/><br/>
 
-### 🗄️ Backend, Databases & Core Architecture
-[![Backend](https://skillicons.dev/icons?i=mysql,java&theme=dark)](https://skillicons.dev)
+### 🗄️ Backend, Databases & Distributed Systems
+[![Backend](https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,java&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-<img src="https://img.shields.io/badge/Core_Java-Enterprise%20OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Django_REST_Framework-API_Design-092E20?style=for-the-badge&logo=django&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Collections_Framework-Data%20Structures-5382A1?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-Async_Microservices-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/MySQL-Relational%20Schema%20Design-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/django--q2-Async_Task_Queue-4169E1?style=for-the-badge&logo=python&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/REST_APIs-System%20Integration-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Core_Java-Enterprise_OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+
+<br/><br/>
+
+### 🎨 Frontend & Design Systems
+[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark)](https://skillicons.dev)
+
+<br/>
+
+<img src="https://img.shields.io/badge/React_19-Modern_SPA-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+&nbsp;
+<img src="https://img.shields.io/badge/TypeScript-Strict_Typing-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/TanStack_Query-Async_State-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/Tailwind_CSS_v4-Design_Tokens-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 
 <br/><br/>
 
@@ -167,11 +222,11 @@
 
 <img src="https://img.shields.io/badge/VS_Code-Development-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Jupyter-Interactive%20Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Google_Colab-Cloud%20Compute-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+<img src="https://img.shields.io/badge/Embedded_Sensors-Wearable_Prototyping-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 &nbsp;
-<img src="https://img.shields.io/badge/Embedded_Sensors-Hardware%20Prototyping-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-ORM_Broker-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 
 </div>
 
