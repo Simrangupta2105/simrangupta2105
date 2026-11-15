@@ -105,7 +105,6 @@ const simran = {
 + exploring latest projects on simranx.vercel.app
 + competing & building in national hackathons (SIH '25 Finalist)
 + open to: collabs, hackathons, cold emails
-- not open to: unverified claims 😌
 ```
 
 <br/>
