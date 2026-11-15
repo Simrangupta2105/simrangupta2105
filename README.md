@@ -82,18 +82,8 @@ const simran = {
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧤 SignSense Glove</h3>
-      Wearable translating Indian Sign Language gestures into digital output. 🏅 <b>Smart India Hackathon (SIH 2025) National Finalist.</b>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-      <img src="https://img.shields.io/badge/Embedded%20C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏆 Honors</h3>
-      🏅 <b>Smart India Hackathon (SIH 2025) National Finalist</b> (SignSense Glove)
-      <br/><br/>
-      🥈 <b>2nd Runner-Up</b>, IIT Kanpur Policy Hackathon
+    <td colspan="2" align="center" valign="middle">
+      🏆 <b>Smart India Hackathon (SIH 2025) National Finalist</b> &nbsp;&nbsp;|&nbsp;&nbsp; 🥈 <b>2nd Runner-Up</b>, IIT Kanpur Policy Hackathon
     </td>
   </tr>
 </table>
@@ -112,7 +102,7 @@ const simran = {
 + building something new (check pinned repos)
 + shipping AI agents that fact-check themselves
 + exploring latest projects on simranx.vercel.app
-+ prototyping SIH '25 finalist assistive wearable tech
++ competing & building in national hackathons (SIH '25 Finalist)
 + open to: collabs, hackathons, cold emails
 - not open to: unverified claims 😌
 ```
@@ -150,7 +140,7 @@ const simran = {
 <br/>
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="tools" />
 
 </div>
 
