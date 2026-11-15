@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Simran%20Gupta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20agents%20%7C%20backend%20%7C%20builder&descSize=18&descAlignY=58" width="100%" alt="Simran Gupta" />
 
 <a href="https://github.com/simrangupta2105">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=i+build+multi-agent+AI+systems;i+break+hallucinations+for+fun;django+%2B+fastapi+%2B+react;always+shipping+something" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=580&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist+🏅;django+%2B+fastapi+%2B+react;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -30,6 +30,8 @@ const simran = {
   roles:    ["software engineer",
              "AI agents builder"],
   interests:["LLMs", "backend", "product"],
+  awards:   ["SIH '25 National Finalist",
+             "IIT Kanpur Hackathon 2nd Runner-Up"],
   mode:     "always building something",
 };
 ```
@@ -67,14 +69,16 @@ const simran = {
   <tr>
     <td width="50%" valign="top">
       <h3>🧤 SignSense Glove</h3>
-      Wearable that turns Indian Sign Language gestures into digital output. <b>SIH 2025 national finalist.</b>
+      Wearable translating Indian Sign Language gestures into digital output. 🏅 <b>Smart India Hackathon (SIH 2025) National Finalist.</b>
       <br/><br/>
       <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
       <img src="https://img.shields.io/badge/Embedded%20C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🏆 Also</h3>
-      2nd Runner-Up, IIT Kanpur Policy Hackathon.
+      <h3>🏆 Honors</h3>
+      🏅 <b>Smart India Hackathon (SIH 2025) National Finalist</b> (SignSense Glove)
+      <br/><br/>
+      🥈 <b>2nd Runner-Up</b>, IIT Kanpur Policy Hackathon
     </td>
   </tr>
 </table>
@@ -99,7 +103,7 @@ Core Java, OOP and SOLID principles, Collections Framework.
 ```diff
 + building something new (check pinned repos)
 + shipping AI agents that fact-check themselves
-+ learning whatever the current thing is
++ prototyping SIH '25 finalist assistive wearable tech
 + open to: collabs, hackathons, cold emails
 - not open to: unverified claims 😌
 ```
