@@ -4,7 +4,7 @@
 
 <!-- Animated Typing Text (linking directly to live portfolio) -->
 <a href="https://simranx.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist;django+%2B+fastapi+%2B+react+%2B+postgresql;explore+portfolio+@+simranx.vercel.app;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3800&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist;langchain+%2B+langgraph+%2B+crewai+%2B+rag;django+%2B+fastapi+%2B+react+%2B+postgresql;explore+portfolio+@+simranx.vercel.app;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -33,7 +33,10 @@ const simran = {
   edu:       "B.Tech CS @ OIST Bhopal — '28",
   roles:     ["software engineer",
               "AI agents builder"],
-  interests: ["LLMs", "backend", "product"],
+  interests: ["Agentic AI & LLMs",
+              "LangChain / LangGraph",
+              "RAG & CrewAI",
+              "backend & product"],
   awards:    ["SIH '25 National Finalist",
               "IIT Kanpur Hackathon 2nd Runner-Up"],
   mode:      "always building something",
@@ -119,6 +122,17 @@ const simran = {
 ## 🧰 tech stack
 
 <div align="center">
+
+**AI Agents & LLMs**<br/>
+<img src="https://img.shields.io/badge/GenAI-8B5CF6?style=for-the-badge&logo=deepmind&logoColor=white" alt="GenAI" />
+<img src="https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-264F4F?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/CrewAI-FF5A5F?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
+<img src="https://img.shields.io/badge/LLMs-0284C7?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-059669?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+
+<br/><br/>
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=python,java,cpp,ts,js" alt="languages" />
