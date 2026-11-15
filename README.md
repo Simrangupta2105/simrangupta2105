@@ -2,15 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Simran%20Gupta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20agents%20%7C%20backend%20%7C%20builder&descSize=18&descAlignY=58" width="100%" alt="Simran Gupta" />
 
-<a href="https://github.com/simrangupta2105">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=580&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist+🏅;django+%2B+fastapi+%2B+react;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
+<!-- Animated Typing Text (linking directly to live portfolio) -->
+<a href="https://simranx.vercel.app/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=i+build+multi-agent+AI+systems;smart+india+hackathon+(sih+'25)+finalist;django+%2B+fastapi+%2B+react+%2B+postgresql;explore+portfolio+@+simranx.vercel.app;i+break+hallucinations+for+fun;always+shipping+something" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/simrangupta2105"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://simranx.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-simranx.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/simran-gupta12" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:simrangupta21007@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/simrangupta2105" target="_blank"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=simrangupta2105&style=for-the-badge&color=A78BFA&label=PAGE+VIEWS" alt="Page Views" />
 
 </div>
 
@@ -24,15 +27,16 @@
 
 ```js
 const simran = {
-  name:     "Simran Gupta",
-  based_in: "Bhopal, India 🇮🇳",
-  edu:      "B.Tech CS @ OIST Bhopal — '28",
-  roles:    ["software engineer",
-             "AI agents builder"],
-  interests:["LLMs", "backend", "product"],
-  awards:   ["SIH '25 National Finalist",
-             "IIT Kanpur Hackathon 2nd Runner-Up"],
-  mode:     "always building something",
+  name:      "Simran Gupta",
+  portfolio: "https://simranx.vercel.app",
+  based_in:  "Bhopal, India 🇮🇳",
+  edu:       "B.Tech CS @ OIST Bhopal — '28",
+  roles:     ["software engineer",
+              "AI agents builder"],
+  interests: ["LLMs", "backend", "product"],
+  awards:    ["SIH '25 National Finalist",
+              "IIT Kanpur Hackathon 2nd Runner-Up"],
+  mode:      "always building something",
 };
 ```
 
@@ -47,11 +51,19 @@ const simran = {
 
 ## 🛠️ building
 
+<div align="center">
+  <a href="https://simranx.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-simranx.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+</div>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/simrangupta2105/VeriAI">VeriAI</a></h3>
-      Multi-agent AI hallucination detection and verification.
+      Multi-agent AI hallucination detection and verification system.
       <br/><br/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -96,6 +108,7 @@ const simran = {
 ```diff
 + building something new (check pinned repos)
 + shipping AI agents that fact-check themselves
++ exploring latest projects on simranx.vercel.app
 + prototyping SIH '25 finalist assistive wearable tech
 + open to: collabs, hackathons, cold emails
 - not open to: unverified claims 😌
@@ -117,7 +130,7 @@ const simran = {
 
 <br/>
 
-**Backend &amp; Data**<br/>
+**Backend & Data**<br/>
 <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,sqlite" alt="backend and data" />
 
 <br/>
@@ -151,9 +164,10 @@ const simran = {
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-REACH%20OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/simrangupta2105"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://simranx.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20SITE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/simran-gupta12" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:simrangupta21007@gmail.com"><img src="https://img.shields.io/badge/EMAIL-REACH%20OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/simrangupta2105" target="_blank"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
