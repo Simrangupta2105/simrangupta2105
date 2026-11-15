@@ -97,17 +97,6 @@ const simran = {
 
 <br/>
 
-## ⚡ always
-
-```diff
-+ building something new (check pinned repos)
-+ shipping AI agents that fact-check themselves
-+ exploring latest projects on simranx.vercel.app
-+ competing & building in national hackathons (SIH '25 Finalist)
-+ open to: collabs, hackathons, cold emails
-```
-
-<br/>
 
 ## 🧰 tech stack
 
