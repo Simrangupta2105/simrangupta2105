@@ -53,13 +53,6 @@ const simran = {
 
 <br/>
 
-## 💼 intern
-
-**Infosys Springboard** · Java Technology Intern · *Nov 2025 – Dec 2025*  
-Engineered modular applications focusing on Core Java, OOP & SOLID principles, and the Collections API.
-
-<br/>
-
 ## ⚡ always
 
 ```diff
@@ -73,11 +66,28 @@ Engineered modular applications focusing on Core Java, OOP & SOLID principles, a
 
 ## 🧰 stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,react,ts,java,c,arduino,git,vscode&theme=dark" alt="tech stack" />
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>🤖 AI &amp; Machine Learning</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="AI & ML" />
+    </td>
+    <td width="50%" valign="top">
+      <b>⚙️ Backend &amp; Databases</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,java&theme=dark" alt="Backend & DB" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎨 Frontend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css&theme=dark" alt="Frontend" />
+    </td>
+    <td width="50%" valign="top">
+      <b>🛠️ Tools &amp; Hardware</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,cpp&theme=dark" alt="Tools & Hardware" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
